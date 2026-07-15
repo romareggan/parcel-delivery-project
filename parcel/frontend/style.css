@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background: #f5f7fb;
+}
+h1 {
+    color: #1e293b;
+}
+.card {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+form {
+    display: grid;
+    gap: 10px;
+    max-width: 500px;
+}
+input, select, button {
+    padding: 10px;
+    font-size: 14px;
+}
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background: #1d4ed8;
+}
